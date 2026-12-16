@@ -1,10 +1,10 @@
 # Pollinea — Open-Source Sovereign AI Infrastructure for Academic Research
 
+> **Language / Langue:** **English** · [Français (Québec / Canada)](#français)
+
 **Pollinea** ([pollinea.app](https://pollinea.app)) builds verifiable, ethics-ready, local-first AI tools for university researchers, laboratories, and research centers across psychology, social sciences, humanities, and health research.
 
 > **Every claim has a source. Every sensitive dataset stays under the investigator's control.**
-
----
 
 ## Open-Source Research Stacks (GNU AGPLv3)
 
@@ -17,9 +17,33 @@ All public repositories below are open source under **GNU AGPLv3** (free for int
 | [**sovereign-zotero-rag**](https://github.com/pollinea/sovereign-zotero-rag) | Local, page-cited laboratory knowledge base enforcing `[Author, Year, p. X]` citations and explicit refusal below similarity threshold | `Zotero` · `Docling` · `Qdrant` · `Ollama` · `Open WebUI` |
 | [**alliance-hpc-ai-bridge**](https://github.com/pollinea/alliance-hpc-ai-bridge) | Offline `Apptainer` recipes and `Slurm` GPU templates for Digital Research Alliance of Canada & Calcul Québec clusters (Narval, Rorqual, Nibi, Fir) | `Apptainer` · `Slurm` · `vLLM` · `Docling` |
 
----
-
 ## Turnkey Lab Deployment, IRB/REB Compliance & Pollinea Platform
 
 - **Pollinea SaaS & Pollinea Studio** ([pollinea.app](https://pollinea.app)) — Integrated sourced research dossier, grant proposal workshop, offline qualitative/quantitative companion, and manuscript workshop.
 - **Turnkey Lab Infrastructure & Annual SLA** — Need on-site / air-gapped workstation deployment (Mac Studio, Linux GPU, or Alliance HPC), IRB/REB & DMP technical documentation, custom connectors (REDCap, Zotero, NVivo), or annual maintenance? Contact us at [pollinea.app](https://pollinea.app).
+
+---
+
+<a id="français"></a>
+
+# Pollinea — Infrastructures IA souveraines et open source pour la recherche universitaire
+
+**Pollinea** ([pollinea.app](https://pollinea.app)) conçoit des outils IA vérifiables, prêts pour l'éthique de la recherche (CER/Loi 25) et locaux d'abord pour les professeur·es, laboratoires et centres de recherche en psychologie, sciences humaines et sociales et sciences de la santé.
+
+> **Chaque phrase a sa source. Chaque jeu de données sensible demeure sous le contrôle de la direction de recherche.**
+
+## Stacks open source pour laboratoires (GNU AGPLv3)
+
+Tous les dépôts publics ci-dessous sont offerts sous licence **GNU AGPLv3** (gratuits pour la recherche académique interne et la science ouverte), avec double licence commerciale disponible via [pollinea.app](https://pollinea.app).
+
+| Dépôt | Rôle | Briques open source |
+|---|---|---|
+| [**offline-qualitative-station**](https://github.com/pollinea/offline-qualitative-station/blob/main/README.fr.md) | Transcription audio locale hors ligne, dé-identification FR-CA/EN, coffre-fort chiffré et exports REFI-QDA (`.qdpx`) / Pollinea Studio avec journal d'audit CER SHA-256 | `WhisperX` · `Presidio` · `Docker` |
+| [**local-prisma-kit**](https://github.com/pollinea/local-prisma-kit/blob/main/README.fr.md) | Chaîne hors ligne de revues systématiques et méta-analyses ancrées à la page, verrou de validation humaine, Kappa de Cohen exact et export R `metafor` | `ASReview` · `Docling` · `Ollama` · `R/metafor` |
+| [**sovereign-zotero-rag**](https://github.com/pollinea/sovereign-zotero-rag/blob/main/README.fr.md) | Base de connaissances locale sourcée à la page imposant les citations `[Auteur, Année, p. X]` et le refus explicite sous le seuil de preuve | `Zotero` · `Docling` · `Qdrant` · `Ollama` · `Open WebUI` |
+| [**alliance-hpc-ai-bridge**](https://github.com/pollinea/alliance-hpc-ai-bridge/blob/main/README.fr.md) | Recettes `Apptainer` hors ligne et scripts `Slurm` GPU pour les grappes de Calcul Québec et de l'Alliance de recherche numérique du Canada (Narval, Rorqual, Nibi, Fir) | `Apptainer` · `Slurm` · `vLLM` · `Docling` |
+
+## Implantation clé en main, conformité CER/PGD & plateforme Pollinea
+
+- **Pollinea SaaS & Pollinea Studio** ([pollinea.app](https://pollinea.app)) — Dossier de recherche sourcé, CV-FRQ, atelier de demandes de subvention, compagnon local d'analyse qualitative/quantitative et atelier d'articles scientifiques.
+- **Implantation en laboratoire & maintien annuel (SLA)** — Besoin d'un déploiement clé en main (Mac Studio, station Linux GPU ou Calcul Québec), d'une annexe technique CER/PGD, de connecteurs sur mesure (REDCap, Zotero, NVivo) ou d'un contrat annuel de maintien ? Visitez [pollinea.app](https://pollinea.app).
