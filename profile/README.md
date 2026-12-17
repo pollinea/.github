@@ -17,8 +17,17 @@ All public repositories below are open source under **GNU AGPLv3** (free for int
 | [**sovereign-zotero-rag**](https://github.com/pollinea/sovereign-zotero-rag) | Local, page-cited laboratory knowledge base enforcing `[Author, Year, p. X]` citations and explicit refusal below similarity threshold | `Zotero` · `Docling` · `Qdrant` · `Ollama` · `Open WebUI` |
 | [**alliance-hpc-ai-bridge**](https://github.com/pollinea/alliance-hpc-ai-bridge) | Offline `Apptainer` recipes and `Slurm` GPU templates for Digital Research Alliance of Canada & Calcul Québec clusters (Narval, Rorqual, Nibi, Fir) | `Apptainer` · `Slurm` · `vLLM` · `Docling` |
 
+## Zero-Install Browser Research Engines (MIT)
+
+Pure TypeScript, zero-runtime-dependency engines powering the free client-side tools of [Pollinea Académie](https://academie.pollinea.app/outils) — fully auditable locally with automated unit tests.
+
+| Repository | Purpose | Live Tools & License |
+|---|---|---|
+| [**pollinea-research-tools**](https://github.com/pollinea/pollinea-research-tools) | Nine browser-native deterministic engines (**OT01–OT09**): OpenAlex/Crossref reference & retraction audit, 12-word verbatim overlap guard, Cohen's Kappa & Krippendorff's Alpha, bilingual AI disclosure, `< 5` cell suppression & microdata detector, APA 7 number guard, Whisper transcript segmenter, 7-section Alliance/FRQ DMP + SHA-256, and grant alignment pre-audit | `TypeScript` · `0 deps` · `MIT` · [academie.pollinea.app/outils](https://academie.pollinea.app/outils) |
+
 ## Turnkey Lab Deployment, IRB/REB Compliance & Pollinea Platform
 
+- **Pollinea Académie** ([academie.pollinea.app](https://academie.pollinea.app)) — Free multidisciplinary courses, companion walkthrough videos, AI research watch, and ready-to-use browser tools.
 - **Pollinea SaaS & Pollinea Studio** ([pollinea.app](https://pollinea.app)) — Integrated sourced research dossier, grant proposal workshop, offline qualitative/quantitative companion, and manuscript workshop.
 - **Turnkey Lab Infrastructure & Annual SLA** — Need on-site / air-gapped workstation deployment (Mac Studio, Linux GPU, or Alliance HPC), IRB/REB & DMP technical documentation, custom connectors (REDCap, Zotero, NVivo), or annual maintenance? Contact us at [pollinea.app](https://pollinea.app).
 
@@ -43,7 +52,16 @@ Tous les dépôts publics ci-dessous sont offerts sous licence **GNU AGPLv3** (g
 | [**sovereign-zotero-rag**](https://github.com/pollinea/sovereign-zotero-rag/blob/main/README.fr.md) | Base de connaissances locale sourcée à la page imposant les citations `[Auteur, Année, p. X]` et le refus explicite sous le seuil de preuve | `Zotero` · `Docling` · `Qdrant` · `Ollama` · `Open WebUI` |
 | [**alliance-hpc-ai-bridge**](https://github.com/pollinea/alliance-hpc-ai-bridge/blob/main/README.fr.md) | Recettes `Apptainer` hors ligne et scripts `Slurm` GPU pour les grappes de Calcul Québec et de l'Alliance de recherche numérique du Canada (Narval, Rorqual, Nibi, Fir) | `Apptainer` · `Slurm` · `vLLM` · `Docling` |
 
+## Micro-outils navigateur zéro installation (MIT)
+
+Moteurs TypeScript purs, sans dépendance d'exécution, propulsant les outils gratuits 100 % locaux de [Pollinea Académie](https://academie.pollinea.app/outils) — vérifiables ligne par ligne et couverts par des tests unitaires automatisés.
+
+| Dépôt | Rôle | Accès & licence |
+|---|---|---|
+| [**pollinea-research-tools**](https://github.com/pollinea/pollinea-research-tools/blob/main/README.fr.md) | Neuf moteurs déterministes 100 % navigateur (**OT01–OT09**) : audit OpenAlex/Crossref & rétractations, garde-fou verbatim 12 mots, Kappa de Cohen & Alpha de Krippendorff, déclaration transparence IA, pré-masqueur `< 5` & microdonnées, vérificateur APA 7 & nombres, segmenteur Whisper, PGD 7 rubriques Alliance/FRQ + SHA-256 et matrice de pré-audit de subvention | `TypeScript` · `0 dép.` · `MIT` · [academie.pollinea.app/outils](https://academie.pollinea.app/outils) |
+
 ## Implantation clé en main, conformité CER/PGD & plateforme Pollinea
 
+- **Pollinea Académie** ([academie.pollinea.app](https://academie.pollinea.app)) — Formations multidisciplinaires gratuites, capsules vidéo, veille IA scientifique et boîte à outils 100 % navigateur.
 - **Pollinea SaaS & Pollinea Studio** ([pollinea.app](https://pollinea.app)) — Dossier de recherche sourcé, CV-FRQ, atelier de demandes de subvention, compagnon local d'analyse qualitative/quantitative et atelier d'articles scientifiques.
 - **Implantation en laboratoire & maintien annuel (SLA)** — Besoin d'un déploiement clé en main (Mac Studio, station Linux GPU ou Calcul Québec), d'une annexe technique CER/PGD, de connecteurs sur mesure (REDCap, Zotero, NVivo) ou d'un contrat annuel de maintien ? Visitez [pollinea.app](https://pollinea.app).
